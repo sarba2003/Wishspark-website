@@ -352,7 +352,7 @@
     }
     .testimonial-role { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
 
-    /* ── Privacy Policy ──────────────────────────────────────── */
+    /* ── Privacy Policy & Delete Account ─────────────────────── */
     .privacy-bg { background: var(--bg2); }
     .privacy-content {
       max-width: 760px; margin: 48px auto 0;
@@ -370,6 +370,25 @@
     }
     .privacy-content ul { padding-left: 20px; margin-top: 8px; }
     .privacy-content li { margin-bottom: 4px; }
+    
+    /* Privacy Table Styles */
+    .privacy-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 0.9rem;
+    }
+    .privacy-table th, .privacy-table td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+      color: var(--muted);
+    }
+    .privacy-table th {
+      background: rgba(123,92,255,0.1);
+      color: var(--purple-lt);
+      font-weight: 700;
+    }
 
     /* ── Footer ──────────────────────────────────────────────── */
     footer {
@@ -435,6 +454,7 @@
     <li><a href="#features">Features</a></li>
     <li><a href="#premium">Premium</a></li>
     <li><a href="#privacy">Privacy</a></li>
+    <li><a href="#delete-account">Delete Account</a></li>
   </ul>
   <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.wishspark.app">Get the app</a>
 </nav>
@@ -709,64 +729,174 @@
   <div class="section-center fade-up">
     <div class="section-label">Legal</div>
     <h2 class="section-title">Privacy Policy</h2>
-    <p class="section-sub">Last updated: June 2025</p>
+    <p class="section-sub">Last updated: June 21, 2026</p>
   </div>
 
   <div class="privacy-content fade-up">
-    <h3>1. Introduction</h3>
-    <p>WishSpark ("we", "our", or "us") is operated by Sarbasakti Panda, India. This Privacy Policy explains how we collect, use, and protect your information when you use our WishSpark mobile application ("App").</p>
+    <p>This Privacy Policy applies to WishSpark (the "App"), a mobile application available on the Google Play Store and operated by Sarbasakti Panda. This policy explains how we collect, use, disclose, and protect your information when you use the App. By accessing or using the App, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
 
-    <h3>2. Information We Collect</h3>
-    <p>We collect the following types of information:</p>
+    <h3>1. Who Can Use This App</h3>
+    <p>The App is intended for users 13 years of age and older. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child under 13 has created an account or provided us with personal information, please contact us at <a href="mailto:sarbasakti2003@gmail.com" style="color: var(--purple-lt);">sarbasakti2003@gmail.com</a> so we can review and delete it.</p>
+
+    <h3>2. User Types & What Each Sees</h3>
     <ul>
-      <li><strong>Account information:</strong> Name and email address when you sign in via Google or other authentication providers.</li>
-      <li><strong>App usage data:</strong> Occasions, preferences, and wish generation history to improve your experience.</li>
-      <li><strong>Device information:</strong> Device type, operating system version, and app version for technical support.</li>
-      <li><strong>Purchase information:</strong> Subscription status managed securely through Google Play Billing.</li>
-      <li><strong>Notification preferences:</strong> Occasion dates and reminder settings you add to the app.</li>
+      <li><strong>Guest users</strong> — can use core wish-generation features without creating an account. The screen shows two banner ads and an interstitial ad that appears periodically (after every few wish generations, not every single one).</li>
+      <li><strong>Registered (signed-in) users</strong> — create an account via Clerk to save preferences and access more features. The screen shows one banner ad and an optional rewarded ad: watching a rewarded ad to completion grants 50 in-app tokens, which can be spent to unlock premium-style content generation without subscribing.</li>
+      <li><strong>Premium users</strong> — registered users with an active paid subscription. No ads of any kind are shown, and all categories, tones, and languages are unlocked without needing tokens.</li>
     </ul>
 
-    <h3>3. How We Use Your Information</h3>
+    <h3>3. Information We Collect</h3>
+    <p><strong>3.1 Information you provide directly</strong></p>
     <ul>
-      <li>To generate personalized wishes using AI</li>
-      <li>To send reminder notifications for occasions you set</li>
-      <li>To manage your premium subscription status</li>
-      <li>To improve the app's features and performance</li>
-      <li>To provide customer support</li>
+      <li><strong>Account information:</strong> when you sign in, our authentication provider, Clerk, collects and manages your email address and credentials on our behalf. We do not directly store your password.</li>
+      <li><strong>Content you create:</strong> wishes or other content you generate or save, stored in our database via Supabase.</li>
+    </ul>
+    
+    <p><strong>3.2 Information collected automatically</strong></p>
+    <ul>
+      <li>Device information (device model, operating system version, language, unique device/advertising identifiers).</li>
+      <li>Usage data (features used, session length, crash logs, general app interactions, token balance and redemption history).</li>
+      <li>Approximate location derived from IP address (used for regional ad delivery and compliance — not precise GPS location).</li>
+      <li>Push notification token: if you enable reminders, Expo's push notification service assigns your device a push token so we can deliver occasion reminders (e.g., upcoming birthdays/anniversaries you've added).</li>
     </ul>
 
-    <h3>4. Data Storage & Security</h3>
-    <p>Your data is securely stored using Supabase (cloud database with encryption at rest and in transit). We do not sell, rent, or share your personal data with third parties for marketing purposes.</p>
+    <p><strong>3.3 Purchase information</strong></p>
+    <p>If you subscribe to Premium, the transaction is processed entirely by Google Play Billing. We do not collect or store your payment card details. We receive confirmation of subscription status to unlock Premium features. In-app tokens earned by watching rewarded ads have no monetary value, cannot be purchased with real money, and are not processed as a financial transaction.</p>
 
-    <h3>5. Third-Party Services</h3>
-    <p>WishSpark uses the following third-party services:</p>
+    <h3>4. How We Use Your Information</h3>
     <ul>
-      <li><strong>Clerk:</strong> Authentication and user management</li>
-      <li><strong>Supabase:</strong> Secure cloud database</li>
-      <li><strong>Google Play Billing:</strong> Subscription payments</li>
-      <li><strong>Google AdMob:</strong> Advertisements for free users</li>
-      <li><strong>OpenAI / AI provider:</strong> Wish generation</li>
+      <li>To provide, operate, and maintain the App's features for each user type.</li>
+      <li>To authenticate registered users (via Clerk) and sync saved content and token balances (via Supabase) across sessions.</li>
+      <li>To deliver and measure advertising for guest and free registered users (banner, interstitial, and rewarded ads); Premium users do not receive ads.</li>
+      <li>To send push notifications for reminders you've opted into (via Expo's notification service).</li>
+      <li>To detect, prevent, and address technical issues, fraud, or abuse — including abuse of the rewarded-ad token system.</li>
+      <li>To communicate with you regarding your account, if necessary.</li>
     </ul>
 
-    <h3>6. In-App Purchases</h3>
-    <p>WishSpark offers a yearly premium subscription (₹99/year) processed securely through Google Play Billing. We do not store your payment card details. Subscriptions can be cancelled anytime through your Google Play account settings.</p>
+    <h3>5. Legal Basis for Processing (Where Applicable)</h3>
+    <p>Where required by applicable privacy laws, we process personal information based on one or more of the following legal bases:</p>
+    <ul>
+      <li>Your consent.</li>
+      <li>Performance of a contract to provide App services.</li>
+      <li>Compliance with legal obligations.</li>
+      <li>Legitimate interests, including security, fraud prevention, and service improvement.</li>
+    </ul>
 
-    <h3>7. Notifications</h3>
-    <p>We send push notifications only for occasions and reminders you explicitly add in the app. You can disable notifications at any time through your device settings.</p>
+    <h3>6. Advertising</h3>
+    <p>The App displays ads supplied by Google AdMob in the following formats:</p>
+    <ul>
+      <li><strong>Banner ads</strong> — shown to guest users (two placements) and signed-in free users (one placement).</li>
+      <li><strong>Interstitial ads</strong> — shown to guest users periodically, after every few wish generations rather than every single one.</li>
+      <li><strong>Rewarded ads</strong> — shown only to signed-in free users who choose to watch one in exchange for 50 in-app tokens. These are opt-in; you are never required to watch an ad to use core features.</li>
+    </ul>
+    <p>Premium subscribers do not see any ads. AdMob may collect and use device identifiers (such as the Google Advertising ID), approximate location, and usage data to deliver and measure ads. The App may display personalized or non-personalized advertisements depending on your device settings, consent choices, and applicable laws. You can also opt out of personalized advertising through your device's ad settings at any time. Learn more about how Google uses data via AdMob at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" style="color: var(--purple-lt);">policies.google.com/technologies/partner-sites</a>.</p>
 
-    <h3>8. Children's Privacy</h3>
-    <p>WishSpark is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
+    <h3>7. Third-Party Services</h3>
+    <table class="privacy-table">
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Purpose</th>
+          <th>Data involved</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Clerk</td>
+          <td>Authentication / account management</td>
+          <td>Email address, authentication credentials, session tokens</td>
+        </tr>
+        <tr>
+          <td>Supabase</td>
+          <td>Database / app data storage</td>
+          <td>Saved wishes, preferences, token balances, app usage records</td>
+        </tr>
+        <tr>
+          <td>Google AdMob</td>
+          <td>Advertising (banner, interstitial, rewarded)</td>
+          <td>Device/ad identifiers, approximate location, usage data</td>
+        </tr>
+        <tr>
+          <td>Expo (expo-notifications)</td>
+          <td>Push notification delivery</td>
+          <td>Device push token, notification preferences</td>
+        </tr>
+        <tr>
+          <td>Google Play Billing</td>
+          <td>Premium subscription purchases</td>
+          <td>Purchase/subscription status (no card details)</td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <p style="margin-top: 20px;"><strong>Third-Party Privacy Policies:</strong></p>
+    <ul>
+      <li><a href="https://clerk.com/privacy" target="_blank" style="color: var(--purple-lt);">Clerk Privacy Policy</a></li>
+      <li><a href="https://supabase.com/privacy" target="_blank" style="color: var(--purple-lt);">Supabase Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/privacy" target="_blank" style="color: var(--purple-lt);">Google Privacy Policy</a></li>
+      <li><a href="https://expo.dev/privacy" target="_blank" style="color: var(--purple-lt);">Expo Privacy Policy</a></li>
+    </ul>
 
-    <h3>9. Your Rights</h3>
-    <p>You have the right to access, correct, or delete your personal data. To request data deletion, contact us at the email below. We will process your request within 30 days.</p>
+    <h3>8. Data Sharing</h3>
+    <p>We do not sell your personal information. We share data only with the service providers listed above, as necessary for them to perform their function (authentication, hosting, advertising, notification delivery, and billing), and where required by law.</p>
 
-    <h3>10. Changes to This Policy</h3>
-    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes through the app or via email.</p>
+    <h3>9. Data Retention</h3>
+    <p>We retain account information for as long as your account remains active. If you delete your account, associated personal data is deleted from both Clerk and Supabase, except where retention is required for legal or fraud-prevention purposes.</p>
 
-    <h3>11. Contact Us</h3>
-    <p>For any privacy-related questions or data deletion requests, contact us at:<br/>
-    <strong>Email:</strong> support@wishspark.app<br/>
-    <strong>Developer:</strong> Sarbasakti Panda, Berhampur, Odisha, India</p>
+    <h3>10. Account & Data Deletion</h3>
+    <p>Users may request deletion of their account and associated personal data at any time by contacting us at <a href="mailto:sarbasakti2003@gmail.com" style="color: var(--purple-lt);">sarbasakti2003@gmail.com</a>.</p>
+    <p>Upon verification of the request, we will delete or anonymize personal information associated with the account unless we are required to retain certain information for legal, security, fraud-prevention, or regulatory purposes.</p>
+
+    <h3>11. International Data Transfers</h3>
+    <p>Our service providers, including Clerk, Supabase, Google, and Expo, may process and store information on servers located in different countries. By using the App, you acknowledge that your information may be transferred to and processed in jurisdictions that may have different data protection laws than those in your country of residence.</p>
+
+    <h3>12. Children's Privacy</h3>
+    <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at <a href="mailto:sarbasakti2003@gmail.com" style="color: var(--purple-lt);">sarbasakti2003@gmail.com</a> so we can delete it.</p>
+
+    <h3>13. Your Rights</h3>
+    <p>Depending on your location, you may have rights to access, correct, export, or delete your personal data, and to object to or restrict certain processing (for example, under the GDPR in the EU/UK or the CCPA in California). To exercise these rights, contact us at <a href="mailto:sarbasakti2003@gmail.com" style="color: var(--purple-lt);">sarbasakti2003@gmail.com</a>.</p>
+
+    <h3>14. Data Security</h3>
+    <p>We rely on Clerk and Supabase's security infrastructure (including encryption in transit) to help protect your information, and we do not store raw passwords ourselves. However, no method of transmission or storage is 100% secure, and we cannot guarantee absolute security.</p>
+
+    <h3>15. Changes to This Policy</h3>
+    <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above, and, where appropriate, additional notice will be provided in the App.</p>
+
+    <h3>16. Contact Us</h3>
+    <p>If you have questions about this Privacy Policy, contact us at:<br/>
+    <strong>Sarbasakti Panda</strong><br/>
+    Email: <a href="mailto:sarbasakti2003@gmail.com" style="color: var(--purple-lt);">sarbasakti2003@gmail.com</a></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── Delete Account ──────────────────────────────────────────── -->
+<section id="delete-account" class="privacy-bg">
+  <div class="section-center fade-up">
+    <div class="section-label">Account Management</div>
+    <h2 class="section-title">Delete Your Account</h2>
+    <p class="section-sub">If you wish to delete your WishSpark account and all associated data, please follow the steps below.</p>
+  </div>
+
+  <div class="privacy-content fade-up" style="max-width: 680px;">
+    <h3>How to Request Account Deletion</h3>
+    <p>In compliance with Google Play Store policies, we provide a straightforward way for you to delete your account. To request the deletion of your account and personal data, please follow these steps:</p>
+    
+    <ul>
+      <li><strong>Step 1:</strong> Open your email client and compose a new message.</li>
+      <li><strong>Step 2:</strong> Send the email to <a href="mailto:sarbasakti2003@gmail.com" style="color: var(--purple-lt); text-decoration: underline;">sarbasakti2003@gmail.com</a>.</li>
+      <li><strong>Step 3:</strong> Use the subject line: <strong>"Account Deletion Request - WishSpark"</strong>.</li>
+      <li><strong>Step 4:</strong> In the email body, clearly state your request to delete your account and include the <strong>email address</strong> or <strong>username</strong> associated with your WishSpark account.</li>
+      <li><strong>Step 5:</strong> Send the email. Our team will process your request and permanently delete your account within 30 days.</li>
+    </ul>
+
+    <h3>Data Deletion Details</h3>
+    <p>Once your account deletion request is processed, all your personal data—including your profile information, saved occasions, reminder settings, and wish history—will be permanently erased from our database. This action is irreversible. If you choose to use WishSpark again, you will need to register a new account.</p>
+    
+    <p style="margin-top: 16px; font-size: 0.85rem; color: var(--muted);">
+      <strong>Note:</strong> If you subscribed to WishSpark Premium via Google Play, deleting your account in our app does not automatically cancel your subscription. Please ensure you cancel your subscription directly through your <strong>Google Play Store account settings</strong> to avoid future charges.
+    </p>
   </div>
 </section>
 
@@ -791,9 +921,10 @@
     <a href="#features">Features</a>
     <a href="#premium">Premium</a>
     <a href="#privacy">Privacy Policy</a>
-    <a href="mailto:support@wishspark.app">Support</a>
+    <a href="#delete-account">Delete Account</a>
+    <a href="mailto:sarbasakti2003@gmail.com">Support</a>
   </div>
-  <div class="footer-copy">© 2025 WishSpark by Sarbasakti Panda. All rights reserved. | Berhampur, Odisha, India</div>
+  <div class="footer-copy">© 2026 WishSpark by Sarbasakti Panda. All rights reserved. | Berhampur, Odisha, India</div>
 </footer>
 
 <script>
